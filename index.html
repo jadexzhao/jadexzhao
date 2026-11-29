@@ -2,11 +2,15 @@
 <html lang="en-GB">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Jade Zhao</title>
   <meta name="description" content="Jade Zhao: Informatics at Indiana University. Path from coursework and Serve IT to Digital Humans, accessibility, and human-centred business technology.">
   <meta name="author" content="Jade Zhao">
   <meta name="theme-color" content="#990000">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Jade Zhao">
   <link rel="canonical" href="https://jadexzhao.github.io/jadexzhao/">
   <meta property="og:title" content="Jade Zhao">
   <meta property="og:description" content="Path from coursework and Serve IT to Digital Humans, accessibility, and human-centred business technology.">
@@ -21,145 +25,70 @@
   <meta name="twitter:description" content="Path from coursework and Serve IT to Digital Humans, accessibility, and human-centred business technology.">
   <meta name="twitter:image" content="https://jadexzhao.github.io/jadexzhao/og.png">
   <meta name="twitter:image:alt" content="Jade Zhao. Informatics at IU Bloomington. Serve IT accessibility work.">
+  <link rel="manifest" href="site.webmanifest">
   <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
   <link rel="icon" href="favicon-16.png" type="image/png" sizes="16x16">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
-  <style>
-    :root {
-      --paper: #fffaf4;
-      --ink: #3d2e2e;
-      --crimson: #990000;
-      --blue: #3a5a7c;
-      --card: #ffffff;
-      --edge: #c8b496;
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      min-height: 100vh;
-      font-family: Georgia, "Times New Roman", serif;
-      color: var(--ink);
-      background:
-        radial-gradient(ellipse 50% 35% at 100% 0%, rgba(248, 226, 168, 0.55), transparent 70%),
-        radial-gradient(ellipse 40% 30% at 0% 100%, rgba(184, 224, 207, 0.35), transparent 70%),
-        var(--paper);
-      padding: 2.5rem 1.25rem 3rem;
-    }
-    main {
-      max-width: 36rem;
-      margin: 0 auto;
-      background: var(--card);
-      border: 1px solid var(--edge);
-      border-radius: 1rem;
-      padding: 1.75rem 1.5rem 1.5rem;
-      box-shadow: 0.2rem 0.25rem 0 rgba(200, 180, 150, 0.45);
-    }
-    h1 {
-      margin: 0 0 0.35rem;
-      color: var(--crimson);
-      font-size: 1.85rem;
-    }
-    h2 {
-      margin: 1.15rem 0 0.45rem;
-      color: var(--crimson);
-      font-size: 1.15rem;
-    }
-    .lede {
-      margin: 0 0 0.4rem;
-      line-height: 1.45;
-    }
-    ul {
-      list-style: none;
-      margin: 0;
-      padding: 0;
-    }
-    li + li { margin-top: 0.65rem; }
-    a {
-      color: var(--blue);
-      font-weight: 700;
-      text-underline-offset: 0.15em;
-    }
-    a:hover { color: var(--crimson); }
-    a:focus-visible {
-      outline: 2px solid var(--crimson);
-      outline-offset: 2px;
-    }
-    .skip {
-      position: absolute;
-      left: 0.75rem;
-      top: 0.75rem;
-      background: #fff;
-      color: var(--crimson);
-      padding: 0.4rem 0.7rem;
-      border: 1px solid var(--edge);
-    }
-    .skip:not(:focus) {
-      position: absolute;
-      width: 1px;
-      height: 1px;
-      overflow: hidden;
-      clip: rect(0 0 0 0);
-    }
-    .note {
-      margin: 1.35rem 0 0;
-      font-size: 0.92rem;
-      line-height: 1.4;
-      color: #5a4a45;
-    }
-    .path-icons {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.45rem;
-      margin: 0.35rem 0 0.75rem;
-    }
-    .path-icons img {
-      width: 1.75rem;
-      height: 1.75rem;
-    }
-  </style>
+  <link rel="stylesheet" href="site.css">
 </head>
 <body>
   <a class="skip" href="#content">Skip to content</a>
-  <main id="content">
-    <h1>Jade Zhao</h1>
-    <p class="lede">Informatics at Indiana University (Luddy), expected May 2027. This site is the path ... the rooms I have actually worked in on the way to Digital Humans, accessibility, and human-centred business technology.</p>
-    <h2>Profile</h2>
-    <ul>
-      <li><strong>Who I am.</strong> Informatics student, Luddy School. Minors in Business Technology and User Experience (UX) Research. First-generation college student. Hudson &amp; Holland Scholar. Web Design and Accessibility Intern, Laurie Burns McRobbie Serve IT Clinic, Jan 2024 to Dec 2025. Accessibility Project Lead from Aug 2026.</li>
-      <li><strong>Interests.</strong> Digital Humans, human-centred artificial intelligence (AI), accessibility, and human-centred business technology.</li>
-      <li><strong>Technical strengths.</strong> WCAG (Web Content Accessibility Guidelines) 2.1 Level AA reviews, HTML structure, written remediation, and handoffs a partner can keep.</li>
-      <li><strong>Work I want.</strong> Roles that join the technical fix to the person using the system. Accessibility, human-centred product work, and Digital Humans research.</li>
-    </ul>
-    <h2>Hudson &amp; Holland</h2>
-    <p>Program Assistant for the Hudson &amp; Holland Scholars Program (IU Office of Student Life), Aug 2026 to present ... scholar programming, engagement, and campus events. <a href="hhsp.html">HHSP page</a></p>
-    <h2>Path to Digital Humans</h2>
-    <div class="path-icons" aria-hidden="true">
-      <img src="assets/icons/openmoji-books.png" alt="">
-      <img src="assets/icons/openmoji-laptop.png" alt="">
-      <img src="assets/icons/openmoji-handshake.png" alt="">
-    </div>
-    <ul>
-      <li><strong>Learn.</strong> Coursework such as <a href="c200.html">CSCI-C 200</a> ... notebook gallery still waiting on my own photos.</li>
-      <li><strong>Ship.</strong> Serve IT accessibility assessments partners can keep after the student team leaves.</li>
-      <li><strong>Host.</strong> <a href="hhsp.html">Hudson &amp; Holland</a> events and scholar connection work.</li>
-      <li><strong>Ask.</strong> <a href="digital-humans.html">XiaoHui ethics note</a> ... when an AI system looks like a person, what makes trust honest enough to keep.</li>
-    </ul>
-    <h2>Links</h2>
-    <ul>
-      <li><a href="portfolio.pdf">Portfolio PDF</a> (résumé is inside it)</li>
-      <li><a href="digital-humans.html">Digital Humans ethics note (XiaoHui)</a></li>
-      <li><a href="hhsp.html">Hudson &amp; Holland Scholars Program</a></li>
-      <li><a href="c200.html">CSCI-C 200 notes</a></li>
-      <li><a href="nashville-acc.html">Town of Nashville accessibility case study</a></li>
-      <li><a href="middle-way-house.html">Middle Way House accessibility case study</a></li>
-      <li><a href="bloomington.html">City of Bloomington accessibility case study</a></li>
-      <li><a href="https://www.linkedin.com/in/zhao-langxi/">LinkedIn</a></li>
-      <li><a href="https://github.com/jadexzhao">GitHub</a></li>
-      <li><a href="https://matchaxmoxie.github.io/matchaxmoxie/">Matcha x Moxie</a> ... classroom notes</li>
-      <li><a href="https://zhao-langxi.github.io/zhao-langxi/">Zhao Langxi</a> ... photography and campus notes</li>
-      <li><a href="mailto:jlzhao@iu.edu">jlzhao@iu.edu</a></li>
-    </ul>
-    <p class="note">Serve IT case pages are assessments and proposed fixes. Live site edits stay with the client. HHSP and ethics pages are my own accounts, not official program pages.</p>
-  </main>
+  <div class="shell">
+    <header class="site-header">
+      <img src="assets/site-pfp.png" width="460" height="460" alt="Portrait of Jade Zhao">
+      <div class="brand">
+        <p class="brand-name">Jade Zhao</p>
+        <p class="brand-meta">Informatics · IU Bloomington · May 2027</p>
+      </div>
+    </header>
+    <nav class="site-nav" aria-label="Site">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="digital-humans.html">Digital Humans</a>
+      <a href="hhsp.html">HHSP</a>
+      <a href="nashville-acc.html">Serve IT</a>
+      <a href="portfolio.pdf">Portfolio PDF</a>
+    </nav>
+    <main id="content" class="card">
+      <h1>Jade Zhao</h1>
+      <p class="lede">Informatics at Indiana University (Luddy), expected May 2027. This site is the path ... the rooms I have actually worked in on the way to Digital Humans, accessibility, and human-centred business technology.</p>
+      <h2>Profile</h2>
+      <ul class="plain">
+        <li><strong>Who I am.</strong> Informatics student, Luddy School. Minors in Business Technology and User Experience (UX) Research. First-generation college student. Hudson &amp; Holland Scholar. Web Design and Accessibility Intern, Laurie Burns McRobbie Serve IT Clinic, Jan 2024 to Dec 2025. Accessibility Project Lead from Aug 2026.</li>
+        <li><strong>Interests.</strong> Digital Humans, human-centred artificial intelligence (AI), accessibility, and human-centred business technology.</li>
+        <li><strong>Technical strengths.</strong> WCAG (Web Content Accessibility Guidelines) 2.1 Level AA reviews, HTML structure, written remediation, and handoffs a partner can keep.</li>
+        <li><strong>Work I want.</strong> Roles that join the technical fix to the person using the system. Accessibility, human-centred product work, and Digital Humans research.</li>
+      </ul>
+      <h2>Hudson &amp; Holland</h2>
+      <p>Program Assistant for the Hudson &amp; Holland Scholars Program (IU Office of Student Life), Aug 2026 to present ... scholar programming, engagement, and campus events. <a href="hhsp.html">HHSP page</a></p>
+      <h2>Path to Digital Humans</h2>
+      <div class="path-icons" aria-hidden="true">
+        <img src="assets/icons/openmoji-books.png" alt="">
+        <img src="assets/icons/openmoji-laptop.png" alt="">
+        <img src="assets/icons/openmoji-handshake.png" alt="">
+      </div>
+      <ul class="plain">
+        <li><strong>Learn.</strong> Coursework such as <a href="c200.html">CSCI-C 200</a> ... notebook gallery still waiting on my own photos.</li>
+        <li><strong>Ship.</strong> Serve IT accessibility assessments partners can keep after the student team leaves.</li>
+        <li><strong>Host.</strong> <a href="hhsp.html">Hudson &amp; Holland</a> events and scholar connection work.</li>
+        <li><strong>Ask.</strong> <a href="digital-humans.html">XiaoHui ethics note</a> ... when an AI system looks like a person, what makes trust honest enough to keep.</li>
+      </ul>
+      <h2>Links</h2>
+      <ul class="plain">
+        <li><a href="portfolio.pdf">Portfolio PDF</a> (résumé is inside it)</li>
+        <li><a href="digital-humans.html">Digital Humans ethics note (XiaoHui)</a></li>
+        <li><a href="hhsp.html">Hudson &amp; Holland Scholars Program</a></li>
+        <li><a href="c200.html">CSCI-C 200 notes</a></li>
+        <li><a href="nashville-acc.html">Town of Nashville accessibility case study</a></li>
+        <li><a href="middle-way-house.html">Middle Way House accessibility case study</a></li>
+        <li><a href="bloomington.html">City of Bloomington accessibility case study</a></li>
+        <li><a href="https://www.linkedin.com/in/zhao-langxi/">LinkedIn</a></li>
+        <li><a href="https://github.com/jadexzhao">GitHub</a></li>
+        <li><a href="https://matchaxmoxie.github.io/matchaxmoxie/">Matcha x Moxie</a> ... classroom notes</li>
+        <li><a href="https://zhao-langxi.github.io/zhao-langxi/">Zhao Langxi</a> ... photography and campus notes</li>
+        <li><a href="mailto:jlzhao@iu.edu">jlzhao@iu.edu</a></li>
+      </ul>
+      <p class="note">Serve IT case pages are assessments and proposed fixes. Live site edits stay with the client. HHSP and ethics pages are my own accounts, not official program pages.</p>
+    </main>
+  </div>
 </body>
 </html>

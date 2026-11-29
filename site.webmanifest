@@ -1,0 +1,25 @@
+{
+  "name": "Jade Zhao",
+  "short_name": "Jade Zhao",
+  "description": "Informatics at Indiana University. Digital Humans, accessibility, and Serve IT work.",
+  "start_url": "/jadexzhao/",
+  "scope": "/jadexzhao/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#fffaf4",
+  "theme_color": "#990000",
+  "icons": [
+    {
+      "src": "/jadexzhao/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/jadexzhao/assets/site-pfp.png",
+      "sizes": "460x460",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
