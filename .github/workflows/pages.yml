@@ -8,7 +8,16 @@ on:
       - "nashville-acc.html"
       - "middle-way-house.html"
       - "bloomington.html"
+      - "hhsp.html"
+      - "digital-humans.html"
+      - "c200.html"
       - "acc-evidence/**"
+      - "hhsp-posters/**"
+      - "assets/**"
+      - "favicon-16.png"
+      - "favicon-32.png"
+      - "apple-touch-icon.png"
+      - "og.png"
       - "portfolio.pdf"
       - "README.md"
       - ".nojekyll"
@@ -38,9 +47,15 @@ jobs:
           cp nashville-acc.html _site/
           cp middle-way-house.html _site/
           cp bloomington.html _site/
-          cp -R acc-evidence _site/
+          cp hhsp.html _site/
+          cp digital-humans.html _site/
+          cp c200.html _site/
           cp portfolio.pdf _site/
+          cp favicon-16.png favicon-32.png apple-touch-icon.png og.png _site/
           cp .nojekyll _site/
+          cp -R acc-evidence _site/
+          cp -R hhsp-posters _site/
+          cp -R assets _site/
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
