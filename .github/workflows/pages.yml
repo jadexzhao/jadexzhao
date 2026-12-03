@@ -3,27 +3,6 @@ name: Deploy GitHub Pages
 on:
   push:
     branches: [main]
-    paths:
-      - "index.html"
-      - "nashville-acc.html"
-      - "middle-way-house.html"
-      - "bloomington.html"
-      - "hhsp.html"
-      - "digital-humans.html"
-      - "c200.html"
-      - "acc-evidence/**"
-      - "hhsp-posters/**"
-      - "assets/**"
-      - "favicon-16.png"
-      - "favicon-32.png"
-      - "apple-touch-icon.png"
-      - "og.png"
-      - "site.css"
-      - "site.webmanifest"
-      - "portfolio.pdf"
-      - "README.md"
-      - ".nojekyll"
-      - ".github/workflows/pages.yml"
   workflow_dispatch:
 
 permissions:
@@ -43,22 +22,30 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
-      - run: |
+      - name: Build _site from public tree
+        run: |
+          set -euo pipefail
           mkdir -p _site
-          cp index.html _site/
-          cp nashville-acc.html _site/
-          cp middle-way-house.html _site/
-          cp bloomington.html _site/
-          cp hhsp.html _site/
-          cp digital-humans.html _site/
-          cp c200.html _site/
-          cp portfolio.pdf _site/
-          cp favicon-16.png favicon-32.png apple-touch-icon.png og.png _site/
-          cp site.css site.webmanifest _site/
-          cp .nojekyll _site/
-          cp -R acc-evidence _site/
-          cp -R hhsp-posters _site/
-          cp -R assets _site/
+          # Copy public files; skip private / tool / git paths.
+          rsync -a \
+            --exclude '.git/' \
+            --exclude '.github/' \
+            --exclude '.cursor/' \
+            --exclude '_site/' \
+            --exclude 'NOTES-FOR-JADE.txt' \
+            --exclude '.DS_Store' \
+            --exclude '*.md' \
+            --exclude 'acc-evidence/portfolio-case-pages/' \
+            ./ _site/
+          # Markdown stays in git for humans; not needed on Pages.
+          rm -f _site/README.md _site/NOTES-FOR-JADE.txt || true
+          touch _site/.nojekyll
+          test -f _site/index.html
+          test -f _site/site.css
+          test -f _site/site.js
+          test -f _site/serve-it.html
+          test -f _site/nashville-acc.html
+          test -f _site/sitemap.xml
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

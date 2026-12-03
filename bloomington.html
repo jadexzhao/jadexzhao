@@ -2,135 +2,61 @@
 <html lang="en-GB">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>City of Bloomington accessibility assessment · Jade Zhao</title>
-  <meta name="description" content="Serve IT case study: WCAG 2.1 AA review of bloomington.in.gov. Findings and proposed remediations. Production edits stay with the city.">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>City of Bloomington Accessibility Assessment · WCAG 2.1 AA · Jade Zhao</title>
+  <meta name="description" content="Serve IT case study: WCAG 2.1 AA review of bloomington.in.gov. Heading structure, image names, and template comparison. Production edits stay with the city.">
   <meta name="author" content="Jade Zhao">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#990000">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Jade Zhao">
   <link rel="canonical" href="https://jadexzhao.github.io/jadexzhao/bloomington.html">
-  <style>
-    :root {
-      --paper: #fffaf4;
-      --ink: #3d2e2e;
-      --crimson: #990000;
-      --blue: #3a5a7c;
-      --card: #ffffff;
-      --edge: #c8b496;
-      --muted: #5a4a45;
-      --priority: #7a4a1a;
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      min-height: 100vh;
-      font-family: Georgia, "Times New Roman", serif;
-      color: var(--ink);
-      background:
-        radial-gradient(ellipse 50% 35% at 100% 0%, rgba(248, 226, 168, 0.55), transparent 70%),
-        radial-gradient(ellipse 40% 30% at 0% 100%, rgba(184, 224, 207, 0.35), transparent 70%),
-        var(--paper);
-      padding: 2.5rem 1.25rem 3rem;
-    }
-    main {
-      max-width: 44rem;
-      margin: 0 auto;
-      background: var(--card);
-      border: 1px solid var(--edge);
-      border-radius: 1rem;
-      padding: 1.75rem 1.5rem 1.5rem;
-      box-shadow: 0.2rem 0.25rem 0 rgba(200, 180, 150, 0.45);
-    }
-    h1 {
-      margin: 0 0 0.5rem;
-      color: var(--crimson);
-      font-size: 1.65rem;
-      line-height: 1.25;
-    }
-    h2 {
-      margin: 1.7rem 0 0.55rem;
-      color: var(--crimson);
-      font-size: 1.2rem;
-      scroll-margin-top: 0.75rem;
-    }
-    h3 {
-      margin: 1.1rem 0 0.35rem;
-      font-size: 1.05rem;
-    }
-    .meta {
-      margin: 0 0 1rem;
-      color: var(--muted);
-      font-size: 0.95rem;
-    }
-    p { line-height: 1.5; margin: 0 0 0.9rem; }
-    ul, ol { margin: 0 0 1rem; padding-left: 1.2rem; line-height: 1.45; }
-    li + li { margin-top: 0.35rem; }
-    a { color: var(--blue); font-weight: 700; text-underline-offset: 0.15em; }
-    a:hover, a:focus-visible { color: var(--crimson); }
-    a:focus-visible {
-      outline: 2px solid var(--crimson);
-      outline-offset: 2px;
-    }
-    .note {
-      margin: 0 0 1rem;
-      padding: 0.75rem 0.9rem;
-      background: #f7f0e4;
-      border-left: 3px solid var(--edge);
-      font-size: 0.95rem;
-      line-height: 1.45;
-      color: var(--muted);
-    }
-    .toc {
-      margin: 0 0 1.1rem;
-      font-size: 0.95rem;
-      line-height: 1.6;
-    }
-    dt {
-      font-weight: 700;
-      margin: 0.75rem 0 0.15rem;
-    }
-    dd { margin: 0 0 0.15rem; line-height: 1.45; }
-    figure {
-      margin: 0 0 1.15rem;
-      padding: 0;
-    }
-    figure img {
-      display: block;
-      width: 100%;
-      height: auto;
-      border: 1px solid var(--edge);
-      border-radius: 0.5rem;
-    }
-    figcaption {
-      margin-top: 0.4rem;
-      font-size: 0.88rem;
-      color: var(--muted);
-      line-height: 1.4;
-    }
-    .priority {
-      font-weight: 700;
-      color: var(--priority);
-    }
-    nav.site-nav { margin-top: 1.35rem; font-size: 0.95rem; }
-    .skip {
-      position: absolute;
-      left: 0.75rem;
-      top: 0.75rem;
-      background: #fff;
-      color: var(--crimson);
-      padding: 0.4rem 0.7rem;
-      border: 1px solid var(--edge);
-    }
-    .skip:not(:focus) {
-      position: absolute;
-      width: 1px;
-      height: 1px;
-      overflow: hidden;
-      clip: rect(0 0 0 0);
-    }
-  </style>
+  <meta property="og:title" content="City of Bloomington Accessibility Assessment · Jade Zhao">
+  <meta property="og:description" content="WCAG 2.1 AA review of bloomington.in.gov: homepage headings, news image names, and the Top Services pattern.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://jadexzhao.github.io/jadexzhao/bloomington.html">
+  <meta property="og:site_name" content="Jade Zhao">
+  <meta property="og:image" content="https://jadexzhao.github.io/jadexzhao/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Jade Zhao. Informatics at IU Bloomington. Serve IT accessibility work.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="City of Bloomington Accessibility Assessment · Jade Zhao">
+  <meta name="twitter:description" content="WCAG 2.1 AA review of bloomington.in.gov: homepage headings, news image names, and the Top Services pattern.">
+  <meta name="twitter:image" content="https://jadexzhao.github.io/jadexzhao/og.png">
+  <meta name="twitter:image:alt" content="Jade Zhao. Informatics at IU Bloomington.">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="icon" href="favicon-16.png" type="image/png" sizes="16x16">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="stylesheet" href="site.css">
 </head>
 <body>
   <a class="skip" href="#content">Skip to content</a>
-  <main id="content">
+  <div class="shell">
+    <div class="site-chrome">
+      <header class="site-header">
+        <picture>
+          <source srcset="assets/site-pfp-192.webp" type="image/webp">
+          <img src="assets/site-pfp-192.png" width="192" height="192" alt="Portrait of Jade Zhao" decoding="async">
+        </picture>
+        <div class="brand">
+          <p class="brand-name">Jade Zhao</p>
+          <p class="brand-meta">Informatics · IU Bloomington · May 2027</p>
+        </div>
+      </header>
+      <nav class="site-nav" aria-label="Site">
+        <a href="index.html">Home</a>
+        <a href="digital-humans.html">Digital Humans</a>
+        <a href="hhsp.html">HHSP</a>
+        <a href="serve-it.html" aria-current="page">Serve IT</a>
+        <a href="portfolio.pdf">Portfolio PDF</a>
+      </nav>
+    </div>
+    <main id="content" class="card">
+
     <h1>City of Bloomington accessibility assessment</h1>
     <p class="meta">Serve IT Clinic · Web Design and Accessibility Intern · Jade Zhao · public-site evidence 22 November 2026</p>
 
@@ -150,7 +76,7 @@
       <a href="#reflection">Reflection</a>
     </nav>
 
-    <p class="note">
+    <p class="note box">
       Scope note: this page documents a review of the public city website.
       It is not a private clinic file, and it is not a live edit.
       Production changes stay with the City of Bloomington.
@@ -286,12 +212,12 @@
     </figure>
 
     <figure>
-      <img src="acc-evidence/bloomington/services.jpg" width="1200" height="800" alt="City of Bloomington Top Services page showing the page title and the start of the Pay Online section">
+      <img src="acc-evidence/bloomington/services.jpg" width="1200" height="800" alt="City of Bloomington Top Services page showing the page title and the start of the Pay Online section" loading="lazy" decoding="async">
       <figcaption>Top Services, 29 August 2026 update: one visible page title, then grouped tasks such as Pay Online. This is the heading pattern the homepage does not yet follow.</figcaption>
     </figure>
 
     <h3>Findings</h3>
-    <ol>
+    <ol class="findings">
       <li>
         <strong>Homepage heading outline.</strong> The homepage exposes no <code>h1</code>.
         The outline starts at <code>h2</code> and stays flat: "Top Services", "News", "Events", individual event titles, and footer groups such as "City Government" are siblings.
@@ -312,25 +238,25 @@
     </ol>
 
     <h3>Prioritised remediation (proposed)</h3>
-    <ul>
+    <ul class="remediation">
       <li>
-        <span class="priority">P1 · One homepage h1.</span>
+        <span class="priority priority-p1">P1 · One homepage h1.</span>
         Add a single page title as <code>h1</code>.
         Demote section labels that are competing with it.
         Put event titles under the Events section as <code>h3</code>, and include the date in the heading when two events share a name.
       </li>
       <li>
-        <span class="priority">P1 · Image names.</span>
+        <span class="priority priority-p1">P1 · Image names.</span>
         Replace <code>cob-thumbnail.png</code> with the story title.
         If the adjacent link text already names the story, and the image adds nothing, use empty alternative text so it is not read twice.
       </li>
       <li>
-        <span class="priority">P2 · Copy the working template.</span>
+        <span class="priority priority-p2">P2 · Copy the working template.</span>
         Use the Top Services heading pattern (one <code>h1</code>, <code>h2</code> groups, <code>h3</code> items) on the homepage instead of a new structure.
         Leave the skip link, the named search field, and the nav contrast in place.
       </li>
       <li>
-        <span class="priority">P3 · Keyboard pass still to do.</span>
+        <span class="priority priority-p3">P3 · Keyboard pass still to do.</span>
         The nav focus style is in the stylesheet. A later pass should tab the icon nav, search, and one payment or report form on a real keyboard and confirm the focus background is visible. That pass is not claimed as finished here.
       </li>
     </ul>
@@ -338,7 +264,7 @@
     <p>Drupal 11. The alt text field is on the image. Do not leave the file name.</p>
 
     <figure>
-      <img src="acc-evidence/howto/bloomington-alt.jpg" width="1100" height="744" alt="How to name pictures on the City of Bloomington site in Drupal 11. Top Services is on screen. Edit the content, replace cob-thumbnail.png with the story title, and keep one Heading 1.">
+      <img src="acc-evidence/howto/bloomington-alt.jpg" width="1100" height="744" alt="How to name pictures on the City of Bloomington site in Drupal 11. Top Services is on screen. Edit the content, replace cob-thumbnail.png with the story title, and keep one Heading 1." loading="lazy" decoding="async">
       <figcaption>Alt text: edit the news item and replace the file name with the story title.</figcaption>
     </figure>
 
@@ -384,26 +310,29 @@
       Reading the heading outline, the image names, and a second template on the same domain told me more than another colour sample would have.
     </p>
 
-    <p>
-      Related Serve IT work:
-      <a href="middle-way-house.html">Middle Way House accessibility case study</a>
+      <div class="case-series">
+        <strong>Also in this Serve IT series</strong><br>
+        <a href="serve-it.html">Serve IT overview</a>
       ·
-      <a href="nashville-acc.html">Town of Nashville accessibility case study</a>.
-      Fuller scrapbook:
-      <a href="portfolio.pdf">portfolio.pdf</a>.
-    </p>
-
-    <nav class="site-nav" aria-label="Case study links">
-      <a href="index.html">Home</a>
+        <a href="nashville-acc.html">Town of Nashville</a>
       ·
       <a href="middle-way-house.html">Middle Way House</a>
       ·
-      <a href="nashville-acc.html">Town of Nashville</a>
-      ·
-      <a href="mailto:jlzhao@iu.edu">jlzhao@iu.edu</a>
-      ·
-      <a href="https://www.linkedin.com/in/zhao-langxi/">LinkedIn</a>
-    </nav>
-  </main>
+        <a href="portfolio.pdf">Portfolio PDF</a>
+      </div>
+
+      <footer class="site-footer">
+        <p>
+          <a href="mailto:jlzhao@iu.edu">jlzhao@iu.edu</a>
+          ·
+          <a href="https://www.linkedin.com/in/zhao-langxi/">LinkedIn</a>
+          ·
+          <a href="https://github.com/jadexzhao">GitHub</a>
+        </p>
+        <p class="footer-updated">Last updated: December 2026</p>
+      </footer>
+    </main>
+  </div>
+  <script src="site.js" defer></script>
 </body>
 </html>

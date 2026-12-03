@@ -2,135 +2,61 @@
 <html lang="en-GB">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Middle Way House accessibility assessment · Jade Zhao</title>
-  <meta name="description" content="Serve IT case study: WCAG 2.1 AA review of middlewayhouse.org. Findings and proposed remediations. Production edits stay with the client.">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Middle Way House Accessibility Assessment · WCAG 2.1 AA · Jade Zhao</title>
+  <meta name="description" content="Serve IT case study: WCAG 2.1 AA review of middlewayhouse.org. Focus, safety dialog, headings, and label fixes. Production edits stay with the client.">
   <meta name="author" content="Jade Zhao">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#990000">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Jade Zhao">
   <link rel="canonical" href="https://jadexzhao.github.io/jadexzhao/middle-way-house.html">
-  <style>
-    :root {
-      --paper: #fffaf4;
-      --ink: #3d2e2e;
-      --crimson: #990000;
-      --blue: #3a5a7c;
-      --card: #ffffff;
-      --edge: #c8b496;
-      --muted: #5a4a45;
-      --priority: #7a4a1a;
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      min-height: 100vh;
-      font-family: Georgia, "Times New Roman", serif;
-      color: var(--ink);
-      background:
-        radial-gradient(ellipse 50% 35% at 100% 0%, rgba(248, 226, 168, 0.55), transparent 70%),
-        radial-gradient(ellipse 40% 30% at 0% 100%, rgba(184, 224, 207, 0.35), transparent 70%),
-        var(--paper);
-      padding: 2.5rem 1.25rem 3rem;
-    }
-    main {
-      max-width: 44rem;
-      margin: 0 auto;
-      background: var(--card);
-      border: 1px solid var(--edge);
-      border-radius: 1rem;
-      padding: 1.75rem 1.5rem 1.5rem;
-      box-shadow: 0.2rem 0.25rem 0 rgba(200, 180, 150, 0.45);
-    }
-    h1 {
-      margin: 0 0 0.5rem;
-      color: var(--crimson);
-      font-size: 1.65rem;
-      line-height: 1.25;
-    }
-    h2 {
-      margin: 1.7rem 0 0.55rem;
-      color: var(--crimson);
-      font-size: 1.2rem;
-      scroll-margin-top: 0.75rem;
-    }
-    h3 {
-      margin: 1.1rem 0 0.35rem;
-      font-size: 1.05rem;
-    }
-    .meta {
-      margin: 0 0 1rem;
-      color: var(--muted);
-      font-size: 0.95rem;
-    }
-    p { line-height: 1.5; margin: 0 0 0.9rem; }
-    ul, ol { margin: 0 0 1rem; padding-left: 1.2rem; line-height: 1.45; }
-    li + li { margin-top: 0.35rem; }
-    a { color: var(--blue); font-weight: 700; text-underline-offset: 0.15em; }
-    a:hover, a:focus-visible { color: var(--crimson); }
-    a:focus-visible {
-      outline: 2px solid var(--crimson);
-      outline-offset: 2px;
-    }
-    .note {
-      margin: 0 0 1rem;
-      padding: 0.75rem 0.9rem;
-      background: #f7f0e4;
-      border-left: 3px solid var(--edge);
-      font-size: 0.95rem;
-      line-height: 1.45;
-      color: var(--muted);
-    }
-    .toc {
-      margin: 0 0 1.1rem;
-      font-size: 0.95rem;
-      line-height: 1.6;
-    }
-    dt {
-      font-weight: 700;
-      margin: 0.75rem 0 0.15rem;
-    }
-    dd { margin: 0 0 0.15rem; line-height: 1.45; }
-    figure {
-      margin: 0 0 1.15rem;
-      padding: 0;
-    }
-    figure img {
-      display: block;
-      width: 100%;
-      height: auto;
-      border: 1px solid var(--edge);
-      border-radius: 0.5rem;
-    }
-    figcaption {
-      margin-top: 0.4rem;
-      font-size: 0.88rem;
-      color: var(--muted);
-      line-height: 1.4;
-    }
-    .priority {
-      font-weight: 700;
-      color: var(--priority);
-    }
-    nav.site-nav { margin-top: 1.35rem; font-size: 0.95rem; }
-    .skip {
-      position: absolute;
-      left: 0.75rem;
-      top: 0.75rem;
-      background: #fff;
-      color: var(--crimson);
-      padding: 0.4rem 0.7rem;
-      border: 1px solid var(--edge);
-    }
-    .skip:not(:focus) {
-      position: absolute;
-      width: 1px;
-      height: 1px;
-      overflow: hidden;
-      clip: rect(0 0 0 0);
-    }
-  </style>
+  <meta property="og:title" content="Middle Way House Accessibility Assessment · Jade Zhao">
+  <meta property="og:description" content="WCAG 2.1 AA review of middlewayhouse.org: keyboard focus, safety dialog, headings, and link purpose.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://jadexzhao.github.io/jadexzhao/middle-way-house.html">
+  <meta property="og:site_name" content="Jade Zhao">
+  <meta property="og:image" content="https://jadexzhao.github.io/jadexzhao/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Jade Zhao. Informatics at IU Bloomington. Serve IT accessibility work.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Middle Way House Accessibility Assessment · Jade Zhao">
+  <meta name="twitter:description" content="WCAG 2.1 AA review of middlewayhouse.org: keyboard focus, safety dialog, headings, and link purpose.">
+  <meta name="twitter:image" content="https://jadexzhao.github.io/jadexzhao/og.png">
+  <meta name="twitter:image:alt" content="Jade Zhao. Informatics at IU Bloomington.">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="icon" href="favicon-16.png" type="image/png" sizes="16x16">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="stylesheet" href="site.css">
 </head>
 <body>
   <a class="skip" href="#content">Skip to content</a>
-  <main id="content">
+  <div class="shell">
+    <div class="site-chrome">
+      <header class="site-header">
+        <picture>
+          <source srcset="assets/site-pfp-192.webp" type="image/webp">
+          <img src="assets/site-pfp-192.png" width="192" height="192" alt="Portrait of Jade Zhao" decoding="async">
+        </picture>
+        <div class="brand">
+          <p class="brand-name">Jade Zhao</p>
+          <p class="brand-meta">Informatics · IU Bloomington · May 2027</p>
+        </div>
+      </header>
+      <nav class="site-nav" aria-label="Site">
+        <a href="index.html">Home</a>
+        <a href="digital-humans.html">Digital Humans</a>
+        <a href="hhsp.html">HHSP</a>
+        <a href="serve-it.html" aria-current="page">Serve IT</a>
+        <a href="portfolio.pdf">Portfolio PDF</a>
+      </nav>
+    </div>
+    <main id="content" class="card">
+
     <h1>Middle Way House accessibility assessment</h1>
     <p class="meta">Serve IT Clinic · Web Design and Accessibility Intern · Jade Zhao · evidence checked 22 November 2026</p>
 
@@ -150,7 +76,7 @@
       <a href="#reflection">Reflection</a>
     </nav>
 
-    <p class="note">
+    <p class="note box">
       Scope note: this page is an assessment and a set of proposed fixes.
       Serve IT does not push changes to middlewayhouse.org from this portfolio.
       The public footer already credits the Serve IT Nonprofit Clinic.
@@ -285,12 +211,12 @@
     </figure>
 
     <figure>
-      <img src="acc-evidence/middle-way/resources.jpg" width="1200" height="800" alt="Middle Way House Resources page with accordion sections for emergency housing, food, and related links">
+      <img src="acc-evidence/middle-way/resources.jpg" width="1200" height="800" alt="Middle Way House Resources page with accordion sections for emergency housing, food, and related links" loading="lazy" decoding="async">
       <figcaption>Resources page: accordion panels for emergency housing, food, clothing, sexual violence, and pets.</figcaption>
     </figure>
 
     <h3>Findings</h3>
-    <ol>
+    <ol class="findings">
       <li>
         <strong>Focus visibility.</strong> A large share of sampled links and controls showed weak or missing visible focus.
         Keyboard users need a clear focus ring on the primary nav, EXIT SITE controls, card links, and accordion buttons.
@@ -318,28 +244,28 @@
     </ol>
 
     <h3>Prioritised remediation (proposed)</h3>
-    <ul>
+    <ul class="remediation">
       <li>
-        <span class="priority">P1 · Focus styles.</span>
+        <span class="priority priority-p1">P1 · Focus styles.</span>
         Add a consistent <code>:focus-visible</code> outline on links, buttons, accordion headers, and EXIT SITE controls.
         Test the full keyboard path through the nav and the safety dialog.
       </li>
       <li>
-        <span class="priority">P1 · Dialog.</span>
+        <span class="priority priority-p1">P1 · Dialog.</span>
         Use a dialog pattern with a labelled title, a focus trap, Escape to close, and focus returned to the opener.
         Keep EXIT SITE as the fast way out for someone who should not stay on the page.
       </li>
       <li>
-        <span class="priority">P2 · Headings.</span>
+        <span class="priority priority-p2">P2 · Headings.</span>
         One page-level <code>h1</code>. Demote repeated hero lines and card titles so the outline matches the page.
       </li>
       <li>
-        <span class="priority">P2 · Names and typos.</span>
+        <span class="priority priority-p2">P2 · Names and typos.</span>
         Replace "Links Here" with the destination, for example "Open Middle Way House Linktree".
         Fix "Additonal" and "Homlessness" in the content system.
       </li>
       <li>
-        <span class="priority">P3 · Accordion state.</span>
+        <span class="priority priority-p3">P3 · Accordion state.</span>
         Expose <code>aria-expanded</code> on the Resources buttons and tie each button to its panel.
       </li>
     </ul>
@@ -347,7 +273,7 @@
     <p>WordPress. Fix the words in the editor. Fill in alt text on each picture.</p>
 
     <figure>
-      <img src="acc-evidence/howto/middle-way-edit.jpg" width="1100" height="763" alt="How to fix Middle Way House labels in WordPress. The Resources page shows an accordion labelled Homlessness. Edit the page, add the missing e, and fill in each image alt text with what the picture shows.">
+      <img src="acc-evidence/howto/middle-way-edit.jpg" width="1100" height="763" alt="How to fix Middle Way House labels in WordPress. The Resources page shows an accordion labelled Homlessness. Edit the page, add the missing e, and fill in each image alt text with what the picture shows." loading="lazy" decoding="async">
       <figcaption>Words and alt text: edit the page, correct the spelling, and describe the picture.</figcaption>
     </figure>
 
@@ -390,26 +316,29 @@
       The useful checks here were the heading outline, the accessible name of a link, and the keyboard behaviour of a dialog that is doing safety work.
     </p>
 
-    <p>
-      Related Serve IT work:
-      <a href="bloomington.html">City of Bloomington accessibility case study</a>
+      <div class="case-series">
+        <strong>Also in this Serve IT series</strong><br>
+        <a href="serve-it.html">Serve IT overview</a>
       ·
-      <a href="nashville-acc.html">Town of Nashville accessibility case study</a>.
-      Fuller scrapbook:
-      <a href="portfolio.pdf">portfolio.pdf</a>.
-    </p>
-
-    <nav class="site-nav" aria-label="Case study links">
-      <a href="index.html">Home</a>
+        <a href="nashville-acc.html">Town of Nashville</a>
       ·
       <a href="bloomington.html">City of Bloomington</a>
       ·
-      <a href="nashville-acc.html">Town of Nashville</a>
-      ·
-      <a href="mailto:jlzhao@iu.edu">jlzhao@iu.edu</a>
-      ·
-      <a href="https://www.linkedin.com/in/zhao-langxi/">LinkedIn</a>
-    </nav>
-  </main>
+        <a href="portfolio.pdf">Portfolio PDF</a>
+      </div>
+
+      <footer class="site-footer">
+        <p>
+          <a href="mailto:jlzhao@iu.edu">jlzhao@iu.edu</a>
+          ·
+          <a href="https://www.linkedin.com/in/zhao-langxi/">LinkedIn</a>
+          ·
+          <a href="https://github.com/jadexzhao">GitHub</a>
+        </p>
+        <p class="footer-updated">Last updated: December 2026</p>
+      </footer>
+    </main>
+  </div>
+  <script src="site.js" defer></script>
 </body>
 </html>
