@@ -6,15 +6,18 @@ Informatics student at Indiana University (Luddy). Digital Humans, Serve IT acce
 
 ## Site map
 
-- [Home](https://jadexzhao.github.io/jadexzhao/)
+Navigation is Work, About, and Résumé. Serve IT is inside Work, not its own tab.
+
+- [Work](https://jadexzhao.github.io/jadexzhao/)
+- [About](https://jadexzhao.github.io/jadexzhao/about.html)
+- [Résumé (PDF)](https://jadexzhao.github.io/jadexzhao/portfolio.pdf)
 - [Digital Humans ethics note (XiaoHui)](https://jadexzhao.github.io/jadexzhao/digital-humans.html)
 - [Hudson & Holland (HHSP)](https://jadexzhao.github.io/jadexzhao/hhsp.html)
-- [Serve IT (case study landing)](https://jadexzhao.github.io/jadexzhao/serve-it.html)
+- [Serve IT (case study landing, linked from Work)](https://jadexzhao.github.io/jadexzhao/serve-it.html)
   - [Town of Nashville ACC](https://jadexzhao.github.io/jadexzhao/nashville-acc.html)
   - [Middle Way House ACC](https://jadexzhao.github.io/jadexzhao/middle-way-house.html)
   - [City of Bloomington ACC](https://jadexzhao.github.io/jadexzhao/bloomington.html)
 - [CSCI-C 200 notes](https://jadexzhao.github.io/jadexzhao/c200.html) (placeholder until notebook photos)
-- [Portfolio (PDF)](https://jadexzhao.github.io/jadexzhao/portfolio.pdf)
 - [LinkedIn](https://www.linkedin.com/in/zhao-langxi/)
 - [GitHub](https://github.com/jadexzhao)
 - [Matcha x Moxie](https://matchaxmoxie.github.io/matchaxmoxie/)

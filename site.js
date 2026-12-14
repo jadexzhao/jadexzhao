@@ -20,22 +20,25 @@
     if (nav.querySelector("[aria-current='page']")) return;
 
     var file = currentFile();
-    var servePages = {
+    var workPages = {
+      "index.html": true,
       "serve-it.html": true,
       "nashville-acc.html": true,
       "middle-way-house.html": true,
-      "bloomington.html": true
+      "bloomington.html": true,
+      "digital-humans.html": true,
+      "hhsp.html": true
     };
 
     var links = nav.querySelectorAll("a[href]");
     for (var i = 0; i < links.length; i++) {
       var href = links[i].getAttribute("href") || "";
-      var name = href.split("/").pop();
+      var name = href.split("/").pop().split("#")[0];
       if (name === file) {
         links[i].setAttribute("aria-current", "page");
         return;
       }
-      if (name === "serve-it.html" && servePages[file]) {
+      if (name === "index.html" && workPages[file]) {
         links[i].setAttribute("aria-current", "page");
         return;
       }

@@ -4,8 +4,9 @@
   Aesthetic: warm paper (#fffaf4), IU crimson (#990000), Georgia-ish serif.
   Shell: .skip → .shell → .site-chrome (.site-header + .site-nav)
          → main#content.card → .site-footer
-  Nav (every page): Home · Digital Humans · HHSP · Serve IT · Portfolio PDF
-  Serve IT landing: serve-it.html (ACC cases link back via .case-series)
+  Nav (every page): Work · About · Résumé
+  Work is index.html. Serve IT cases, Digital Humans, and HHSP live in the work grid.
+  Serve IT landing: serve-it.html (not in the nav; ACC cases link back via .case-series)
   Case studies: .toc, .note / .note.box, .meta, .priority(-p1|-p2|-p3),
                 .case-series, .findings, .remediation, figure/figcaption
   Featured lists: .project-list / .project-card
@@ -78,13 +79,30 @@ body {
   margin: 0 auto;
 }
 
+.shell.shell-wide {
+  --shell-max: 68rem;
+  --shell-max-wide: 72rem;
+}
+
 /* --- Header --- */
 
 .site-header {
+  margin: 0 0 1rem;
+}
+
+.brand-home {
   display: flex;
   align-items: center;
   gap: 0.9rem;
-  margin: 0 0 1rem;
+  min-width: 0;
+  color: inherit;
+  font-weight: 400;
+  text-decoration: none;
+}
+
+a.brand-home:hover,
+a.brand-home:focus-visible {
+  color: inherit;
 }
 
 .site-header img,
@@ -140,6 +158,12 @@ body {
 .site-nav a:focus-visible,
 .site-nav a[aria-current="page"] {
   color: var(--crimson);
+}
+
+.site-nav a[aria-current="page"] {
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.28em;
 }
 
 /* --- Card / main --- */
@@ -392,6 +416,250 @@ figcaption {
   line-height: 1.4;
   color: var(--ink);
   font-size: 0.95rem;
+}
+
+/* --- Home: identity, work grid, this-site case --- */
+
+.hero {
+  margin: 0 0 0.35rem;
+}
+
+.hero .lede,
+.hero .looking,
+.looking {
+  max-width: 42rem;
+}
+
+.looking {
+  margin: 0.9rem 0 0.2rem;
+  padding: 0.75rem 0.9rem;
+  background: #f7f0e4;
+  border-left: 3px solid var(--crimson);
+  line-height: 1.45;
+}
+
+.looking strong {
+  color: var(--crimson);
+}
+
+.work-grid {
+  list-style: none;
+  margin: 0.35rem 0 1rem;
+  padding: 0;
+  display: grid;
+  gap: 0.9rem;
+}
+
+.work-grid a.work-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  border: 1px solid var(--edge);
+  border-radius: 0.75rem;
+  overflow: hidden;
+  background: #fffdf9;
+  text-decoration: none;
+  color: inherit;
+  font-weight: 400;
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.work-grid a.work-card:hover,
+.work-grid a.work-card:focus-visible {
+  border-color: var(--crimson);
+  background: #fff8f0;
+  color: inherit;
+}
+
+.work-grid .work-card img {
+  display: block;
+  width: 100%;
+  height: 14.5rem;
+  object-fit: cover;
+  border: 0;
+  border-radius: 0;
+  border-bottom: 1px solid var(--edge);
+  background: #f3eee6;
+}
+
+.work-grid .shot-top { object-position: top center; }
+
+.work-grid .work-card img.shot-face,
+.work-grid .work-card img.shot-poster {
+  object-fit: contain;
+  object-position: center;
+}
+
+.work-grid .work-card img.shot-face {
+  background: #e4edf6;
+}
+
+.work-span .work-card img.shot-face {
+  height: 20rem;
+}
+
+.work-copy {
+  display: block;
+  padding: 0.85rem 0.95rem 1rem;
+}
+
+.kicker {
+  display: block;
+  margin: 0 0 0.2rem;
+  color: var(--blue);
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+.work-copy .project-title {
+  display: block;
+  color: var(--crimson);
+  font-weight: 700;
+  font-size: 1.05rem;
+  margin: 0 0 0.2rem;
+}
+
+.work-copy .project-meta {
+  display: block;
+  color: var(--muted);
+  font-size: 0.88rem;
+  margin: 0 0 0.4rem;
+}
+
+.work-copy .project-blurb {
+  margin: 0;
+  line-height: 1.4;
+  color: var(--ink);
+  font-size: 0.95rem;
+}
+
+.site-case {
+  margin: 0.4rem 0 0.2rem;
+  padding: 0.2rem 0.15rem 0;
+}
+
+.swatches {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem 1.1rem;
+  list-style: none;
+  margin: 0 0 0.9rem;
+  padding: 0;
+}
+
+.swatches li {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  margin: 0;
+}
+
+.swatch {
+  width: 1.15rem;
+  height: 1.15rem;
+  border-radius: 0.25rem;
+  border: 1px solid var(--edge);
+  display: inline-block;
+  flex: none;
+}
+
+.swatch-paper { background: var(--paper); }
+.swatch-crimson { background: var(--crimson); }
+.swatch-ink { background: var(--ink); }
+
+.lead-figure {
+  margin: 0.35rem 0 1.15rem;
+}
+
+/* --- About: visual résumé --- */
+
+.timeline {
+  list-style: none;
+  margin: 0 0 1rem;
+  padding: 0;
+}
+
+.timeline li {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.15rem;
+  margin: 0;
+  padding: 0.75rem 0;
+  border-top: 1px solid rgba(200, 180, 150, 0.75);
+}
+
+.timeline .when {
+  color: var(--crimson);
+  font-weight: 700;
+  font-size: 0.92rem;
+}
+
+.timeline .what {
+  display: grid;
+  gap: 0.15rem;
+}
+
+.timeline .detail {
+  color: var(--muted);
+  line-height: 1.4;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  list-style: none;
+  margin: 0 0 0.75rem;
+  padding: 0;
+}
+
+.chips li {
+  margin: 0;
+  padding: 0.28rem 0.7rem;
+  border: 1px solid var(--edge);
+  border-radius: 999px;
+  background: #fffdf9;
+  font-size: 0.9rem;
+  line-height: 1.3;
+}
+
+@media (min-width: 40rem) {
+  .timeline li {
+    grid-template-columns: 10.5rem 1fr;
+    gap: 0.85rem;
+    align-items: start;
+  }
+}
+
+@media (min-width: 48rem) {
+  .work-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .work-span {
+    grid-column: 1 / -1;
+  }
+
+  .work-grid .work-span a.work-card {
+    flex-direction: row;
+    align-items: stretch;
+  }
+
+  .work-grid .work-span a.work-card img.shot-face {
+    width: 22rem;
+    height: auto;
+    min-height: 18rem;
+    flex: none;
+    border-bottom: 0;
+    border-right: 1px solid var(--edge);
+  }
+
+  .work-span .work-copy {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 1.35rem 1.5rem 1.5rem;
+  }
 }
 
 /* --- HHSP events --- */
