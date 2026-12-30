@@ -21,3 +21,5 @@ Business names and rental identifying details are intentionally omitted. Case-st
 ## Design and privacy notes
 
 The public portfolio uses local assets, responsive CSS, and no analytics or AI inference scripts. It explains project scope, technical choices, and documented deliverables without private client identifiers. OpenMoji icon assets are unmodified and licensed under CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/.
+
+The project previews are screenshots of the two fictional proof-of-concept pages; no identifying client photos, private business information or real booking details are included. The design draws on the project-first, evidence-led case-study patterns of [Clearleft](https://clearleft.com/work) and [Work & Co](https://work.co/clients/), without copying their branding or materials.
