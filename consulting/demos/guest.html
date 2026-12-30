@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Guest guide demo | Indy Local Collective</title>
+  <meta name="description" content="Fictional bilingual guest onboarding guide with an arrival checklist. No real property or access information.">
+  <meta name="robots" content="noindex, follow"><link rel="icon" href="../favicon-32.png" sizes="32x32"><link rel="stylesheet" href="demo.css"><script src="guest.js" defer></script>
+</head>
+<body class="guest">
+<a class="skip" href="#main" data-en="Skip to content" data-zh="跳到正文">Skip to content</a>
+<header class="demo-header"><div class="frame"><a href="../../index.html#case-hospitality" data-en="← Back to case study" data-zh="← 返回项目案例">← Back to case study</a><span data-en="Indy Local Collective / Prototype 02" data-zh="Indy Local Collective / 原型 02">Indy Local Collective / Prototype 02</span></div></header>
+<main class="frame" id="main" tabindex="-1">
+  <div class="disclosure"><strong data-en="Proof of concept" data-zh="概念验证">Proof of concept</strong> &nbsp; <span data-en="Fictional guest guide. No real property, address, access code, or booking." data-zh="虚构的入住指南。不包含真实房源、地址、门锁密码或预订信息。">Fictional guest guide. No real property, address, access code, or booking.</span></div>
+  <div class="demo-heading">
+    <div><p class="kicker" data-en="Sample welcome guide" data-zh="入住指南示例">Sample welcome guide</p><h1 data-en="Make yourself at home." data-zh="欢迎入住">Make yourself at home.</h1><p data-en="A small guide for arrival, your stay and departure." data-zh="从抵达到退房，一份简单实用的小指南。">A small guide for arrival, your stay and departure.</p></div>
+    <div class="language" role="group" aria-label="Guide language"><button type="button" data-language="en" lang="en" aria-pressed="true">English</button><button type="button" data-language="zh" lang="zh-Hans" aria-pressed="false">简体中文</button></div>
+  </div>
+  <div class="guide-layout">
+    <nav class="guide-nav" aria-label="Guide contents"><p class="kicker" data-en="In this guide" data-zh="指南目录">In this guide</p>
+      <ol><li><a href="#arrival" data-en="Arrival" data-zh="抵达与入住">Arrival</a></li><li><a href="#during" data-en="During your stay" data-zh="入住期间">During your stay</a></li><li><a href="#local" data-en="Explore the area" data-zh="探索周边">Explore the area</a></li><li><a href="#departure" data-en="Before leaving" data-zh="退房前">Before leaving</a></li></ol>
+      <button type="button" id="print-guide" class="quiet" data-en="Print guide" data-zh="打印指南">Print guide</button>
+    </nav>
+    <div class="guide-content">
+      <section id="arrival"><p class="kicker">01</p><h2 data-en="Arrival" data-zh="抵达与入住">Arrival</h2>
+        <p data-en="Check your booking confirmation for the correct arrival time. Your host would share entry instructions privately before check-in." data-zh="请查看预订确认信息，核实入住时间。房东将在入住前通过私人渠道发送门锁及入户说明。">Check your booking confirmation for the correct arrival time. Your host would share entry instructions privately before check-in.</p>
+        <div class="guide-tip"><strong data-en="Keep access information private" data-zh="请妥善保管入户信息">Keep access information private</strong><p data-en="Do not share entry codes publicly. For a real stay, use your booking platform to contact your host." data-zh="请勿公开分享门锁密码。实际入住时，请通过预订平台联系房东。">Do not share entry codes publicly. For a real stay, use your booking platform to contact your host.</p></div>
+      </section>
+      <section id="during"><p class="kicker">02</p><h2 data-en="During your stay" data-zh="入住期间">During your stay</h2>
+        <dl class="guide-facts"><div><dt data-en="Wi-Fi" data-zh="无线网络">Wi-Fi</dt><dd data-en="Network details would be provided in the private arrival message." data-zh="无线网络信息将在私人入住消息中提供。">Network details would be provided in the private arrival message.</dd></div><div><dt data-en="Quiet hours" data-zh="安静时段">Quiet hours</dt><dd data-en="Follow the house rules in your reservation." data-zh="请遵守预订信息中的房屋规定。">Follow the house rules in your reservation.</dd></div><div><dt data-en="Help" data-zh="需要帮助">Help</dt><dd data-en="Message your host through the booking platform. In an emergency, contact local emergency services." data-zh="请通过预订平台给房东发送消息。如遇紧急情况，请联系当地紧急救援服务。">Message your host through the booking platform. In an emergency, contact local emergency services.</dd></div></dl>
+      </section>
+      <section id="local"><p class="kicker">03</p><h2 data-en="Explore the area" data-zh="探索周边">Explore the area</h2><p data-en="A real guide could list nearby coffee shops, grocery stores, parks and transport links, verified before publication. This demo does not recommend a real location." data-zh="实际的指南可以列出附近的咖啡馆、超市、公园和交通信息，并在发布前核实。本示例不推荐任何真实地点。">A real guide could list nearby coffee shops, grocery stores, parks and transport links, verified before publication. This demo does not recommend a real location.</p>
+        <div class="local-categories"><span data-en="Coffee &amp; food" data-zh="咖啡与美食">Coffee &amp; food</span><span data-en="Groceries" data-zh="购物">Groceries</span><span data-en="Walks &amp; parks" data-zh="散步与公园">Walks &amp; parks</span><span data-en="Getting around" data-zh="出行">Getting around</span></div>
+      </section>
+      <section id="departure"><p class="kicker">04</p><h2 data-en="Before leaving" data-zh="退房前">Before leaving</h2><p data-en="Check your reservation for the actual checkout time. Try the sample checklist below." data-zh="请在预订信息中查看实际退房时间。试用下方的退房清单。">Check your reservation for the actual checkout time. Try the sample checklist below.</p>
+        <div class="checklist"><div class="check-heading"><strong data-en="Checkout checklist" data-zh="退房清单">Checkout checklist</strong><span id="progress" role="status">0 of 4 complete</span></div><label><input type="checkbox"><span data-en="Collect personal belongings" data-zh="收拾个人物品">Collect personal belongings</span></label><label><input type="checkbox"><span data-en="Check for items left behind" data-zh="检查是否遗漏物品">Check for items left behind</span></label><label><input type="checkbox"><span data-en="Turn off lights and appliances as instructed" data-zh="按照说明关闭灯具和电器">Turn off lights and appliances as instructed</span></label><label><input type="checkbox"><span data-en="Follow the host's checkout and lock-up instructions" data-zh="按照房东的要求退房并锁门">Follow the host's checkout and lock-up instructions</span></label><button type="button" id="reset" class="quiet" data-en="Reset checklist" data-zh="重置清单">Reset checklist</button></div>
+      </section>
+    </div>
+  </div>
+  <section class="notes"><h2 data-en="What this demonstrates" data-zh="原型展示的功能">What this demonstrates</h2><p data-en="Bilingual information design, jump navigation, a client-side checklist and print-friendly formatting. No guest details, access codes, analytics or booking information are collected or stored." data-zh="双语信息设计、章节导航、浏览器端清单及适合打印的页面格式。不收集或存储住客资料、门锁密码、分析数据或预订信息。">Bilingual information design, jump navigation, a client-side checklist and print-friendly formatting. No guest details, access codes, analytics or booking information are collected or stored.</p></section>
+</main>
+<footer class="demo-footer"><div class="frame"><span data-en="Matcha Green Consulting · Demo only" data-zh="Matcha Green Consulting · 仅用于演示">Matcha Green Consulting · Demo only</span><a href="restaurant.html" data-en="View restaurant prototype →" data-zh="查看餐厅订餐原型 →">View restaurant prototype →</a></div></footer>
+</body></html>

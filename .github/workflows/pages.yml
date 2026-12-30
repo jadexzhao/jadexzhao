@@ -22,30 +22,26 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
-      - name: Build _site from public tree
+      - name: Build public consulting site
         run: |
           set -euo pipefail
           mkdir -p _site
-          # Copy public files; skip private / tool / git paths.
-          rsync -a \
-            --exclude '.git/' \
-            --exclude '.github/' \
-            --exclude '.cursor/' \
-            --exclude '_site/' \
-            --exclude 'NOTES-FOR-JADE.txt' \
-            --exclude '.DS_Store' \
-            --exclude '*.md' \
-            --exclude 'acc-evidence/portfolio-case-pages/' \
-            ./ _site/
-          # Markdown stays in git for humans; not needed on Pages.
-          rm -f _site/README.md _site/NOTES-FOR-JADE.txt || true
+          # Only publish the current consulting site; retain legacy sources in git.
+          cp index.html 404.html robots.txt sitemap.xml _site/
+          cp -R consulting _site/consulting
           touch _site/.nojekyll
           test -f _site/index.html
-          test -f _site/site.css
-          test -f _site/site.js
-          test -f _site/serve-it.html
-          test -f _site/nashville-acc.html
-          test -f _site/sitemap.xml
+          test -f _site/consulting/site.css
+          test -f _site/consulting/favicon-32.png
+          test -f _site/consulting/jadexzhao-favicon.jpg
+          test -f _site/consulting/icon-180.png
+          test -f _site/consulting/og.png
+          test -f _site/consulting/manifest.webmanifest
+          test -f _site/consulting/demos/restaurant.html
+          test -f _site/consulting/demos/guest.html
+          test -f _site/consulting/demos/restaurant.js
+          test -f _site/consulting/demos/guest.js
+          test -f _site/consulting/demos/demo.css
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

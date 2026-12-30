@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Restaurant ordering demo | Indy Local Collective</title>
+  <meta name="description" content="A fictional restaurant ordering proof of concept. Browse a sample menu, build a cart and review a simulated order.">
+  <meta name="robots" content="noindex, follow"><link rel="icon" href="../favicon-32.png" sizes="32x32"><link rel="stylesheet" href="demo.css"><script src="restaurant.js" defer></script>
+</head>
+<body class="restaurant">
+<a class="skip" href="#main">Skip to content</a>
+<header class="demo-header"><div class="frame"><a href="../../index.html#case-restaurant">← Back to case study</a><span>Indy Local Collective / Prototype 01</span></div></header>
+<main class="frame" id="main" tabindex="-1">
+  <div class="disclosure"><strong>Proof of concept</strong> &nbsp; Fictional menu and prices. No real restaurant, payments, orders or customer data.</div>
+  <div class="demo-heading"><div><p class="kicker">Sample storefront</p><h1>The Neighborhood Café</h1><p>Lunch, snacks and something to drink.</p></div><div class="heading-note">Sample menu<br><strong>Pickup ordering demo</strong></div></div>
+  <div class="order-layout">
+    <section aria-labelledby="menu-heading">
+      <div class="menu-heading"><h2 id="menu-heading">Menu</h2><a href="#cart-heading" id="cart-jump">View cart (0) ↓</a></div>
+      <div class="filter" role="group" aria-label="Filter menu"><button type="button" data-filter="all" aria-pressed="true">All</button><button type="button" data-filter="lunch" aria-pressed="false">Lunch</button><button type="button" data-filter="sides" aria-pressed="false">Sides</button><button type="button" data-filter="drinks" aria-pressed="false">Drinks</button></div>
+      <p class="sr-only" id="filter-status" role="status"></p>
+      <div class="menu-list">
+        <article class="dish" data-category="lunch" data-id="sandwich" data-name="Caprese sandwich" data-price="950"><div><p class="dish-type">Lunch</p><h3>Caprese sandwich</h3><p>Tomato, mozzarella and basil on toasted bread.</p></div><div class="dish-controls"><strong>$9.50</strong><button type="button" class="add" aria-label="Add Caprese sandwich">Add +</button></div></article>
+        <article class="dish" data-category="lunch" data-id="bowl" data-name="Garden grain bowl" data-price="1050"><div><p class="dish-type">Lunch</p><h3>Garden grain bowl</h3><p>Roasted vegetables, grains and lemon dressing.</p></div><div class="dish-controls"><strong>$10.50</strong><button type="button" class="add" aria-label="Add Garden grain bowl">Add +</button></div></article>
+        <article class="dish" data-category="sides" data-id="soup" data-name="Tomato soup" data-price="450"><div><p class="dish-type">Sides</p><h3>Tomato soup</h3><p>A cup of warm tomato soup.</p></div><div class="dish-controls"><strong>$4.50</strong><button type="button" class="add" aria-label="Add Tomato soup">Add +</button></div></article>
+        <article class="dish" data-category="sides" data-id="salad" data-name="House salad" data-price="500"><div><p class="dish-type">Sides</p><h3>House salad</h3><p>Mixed greens, cucumber and vinaigrette.</p></div><div class="dish-controls"><strong>$5.00</strong><button type="button" class="add" aria-label="Add House salad">Add +</button></div></article>
+        <article class="dish" data-category="drinks" data-id="tea" data-name="Iced tea" data-price="300"><div><p class="dish-type">Drinks</p><h3>Iced tea</h3><p>Freshly brewed black tea over ice.</p></div><div class="dish-controls"><strong>$3.00</strong><button type="button" class="add" aria-label="Add Iced tea">Add +</button></div></article>
+        <article class="dish" data-category="drinks" data-id="lemonade" data-name="Lemonade" data-price="350"><div><p class="dish-type">Drinks</p><h3>Lemonade</h3><p>Classic lemon and sugar.</p></div><div class="dish-controls"><strong>$3.50</strong><button type="button" class="add" aria-label="Add Lemonade">Add +</button></div></article>
+      </div>
+      <noscript><p>Enable JavaScript to try the cart. The sample menu is still readable.</p></noscript>
+    </section>
+    <aside class="cart" aria-labelledby="cart-heading">
+      <p class="kicker">Your sample order</p><h2 id="cart-heading" tabindex="-1">Order summary</h2>
+      <p id="empty">Your cart is empty. Choose something from the menu.</p>
+      <ul id="cart-items" class="cart-items" aria-label="Items in cart"></ul>
+      <dl class="total"><dt>Sample subtotal</dt><dd id="subtotal">$0.00</dd></dl>
+      <button type="button" class="primary" id="review" disabled>Review sample order →</button>
+      <button type="button" class="quiet" id="clear" disabled>Clear cart</button>
+      <p class="small">No taxes, payment details, or delivery estimates are simulated. Cart contents stay in this page only.</p>
+      <div class="review-panel" id="review-panel" hidden tabindex="-1">
+        <h3>Sample order review</h3><p id="review-message"></p><p>In a live project, this is where a verified ordering provider would take over. This prototype stops here. Nothing was sent or charged.</p>
+        <button type="button" class="quiet" id="close-review">Continue browsing</button>
+      </div>
+      <p class="sr-only" id="cart-status" role="status" aria-live="polite"></p>
+    </aside>
+  </div>
+  <section class="notes"><h2>What this demonstrates</h2><p>Responsive menu structure, category filters, item selection, accessible controls, integer-cent price calculations and a clear boundary between browsing and checkout. The prototype is separate from the real case study and uses entirely fabricated data.</p></section>
+</main>
+<footer class="demo-footer"><div class="frame"><span>Matcha Green Consulting · Demo only</span><a href="guest.html">View guest guide prototype →</a></div></footer>
+</body></html>
